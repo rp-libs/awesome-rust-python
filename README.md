@@ -93,6 +93,7 @@ Tools for machine learning, NLP, and AI applications.
 - [monty](https://github.com/pydantic/monty) - Minimal secure Python interpreter for AI workloads.
 - [safetensors](https://github.com/huggingface/safetensors) - Safe and fast tensor serialization format.
 - [tokenizers](https://github.com/huggingface/tokenizers) - Fast tokenizers for NLP pipelines.
+- [WarpFabric](https://github.com/Rahulchaube1/warpfabric) - Zero-copy Safetensors mmap views, multi-tier KV-cache, GIL-free DataLoader, and Zero-OOM GPU planner.
 
 ## Performance & Caching
 
