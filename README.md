@@ -14,6 +14,7 @@ Python libraries and tools powered by Rust.
 
 - [Build Tools & Frameworks](#build-tools--frameworks)
 - [Data Processing](#data-processing)
+- [Audio & Multimedia](#audio--multimedia)
 - [Development Tools](#development-tools)
 - [Web & Networking](#web--networking)
 - [Machine Learning & AI](#machine-learning--ai)
@@ -39,6 +40,12 @@ Tools and frameworks for building Rust-powered Python extensions.
 - [rustimport](https://github.com/mityax/rustimport) - Import Rust source files directly from Python.
 - [RustPython](https://github.com/RustPython/RustPython) - Python Interpreter written in Rust.
 - [setuptools-rust](https://github.com/PyO3/setuptools-rust) - Setuptools plugin for building Rust extensions.
+
+## Audio & Multimedia
+
+Libraries for audio playback, decoding, editing and recording.
+
+- [sound_rs](https://github.com/Neksand/sound_rs) - Python audio I/O with Rust-compiled decoders (MP3, FLAC, WAV, OGG, M4A/AAC, Opus): streaming playback, NumPy decoding, recording, frame-first editing and bounded-memory WAV writing without ffmpeg.
 
 ## Data Processing
 
